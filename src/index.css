@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+ :root{
+   --royal-blue: #1e3a8a;
+   --blue:#96C2DB;
+   --grey:#E5E5E5;
+   --whilte:#FFFFFF;
+   --cream:#F5F5F5;
+   --white-smoke:#F0F0F0;
+   --bright-red:#E74C3C;
+ }
+ body{
+        background-color: var(--white-smoke);
+    }
+
+.header{
+   margin-bottom: 50px;
+   background-image: linear-gradient(to bottom ,#bdabab, #beacac);
+}
+
+.header-links{
+    width:250px;
+}
+.header a{
+    text-decoration: none;
+    color:white;
+    font-weight: 500;
+    margin-right: 20px;
+}
